@@ -155,7 +155,7 @@ kbd{background:#fff;color:#222;border-radius:5px;padding:1px 6px;border-bottom:3
 <div id="btns">
   <button class="btn rb" id="streak" style="visibility:hidden">✈ AIR<br>STRIKE</button>
   <button class="btn rb" id="buddy">🤝 Buddy<i id="bcount">1</i></button>
-  <button class="btn rb" id="build">🧱 Build</button>
+  <button class="btn rb" id="build" style="visibility:hidden">⬇<br>Down</button>
   <button class="btn rb" id="car">🚗 Get in</button>
   <button class="btn rb" id="gun">🔫</button>
   <button class="btn rb" id="jump">⬆ Jump</button>
@@ -166,7 +166,7 @@ kbd{background:#fff;color:#222;border-radius:5px;padding:1px 6px;border-bottom:3
 
 <div id="start" class="overlay">
   <img src="/title.jpg" alt="Block City Blasters" style="width:min(620px,80vw);max-height:46vh;object-fit:contain;border-radius:18px;box-shadow:0 8px 30px #0008;margin:6px auto 4px;display:block" onerror="this.remove();document.getElementById('t1').style.display=''"><h1 id="t1" style="display:none">BLOCK CITY<br>BLASTERS</h1>
-  <p>Robots <b>and zombies</b> have invaded Block City! Grab weapons, cars and the 🚁 helicopter. Blast them — or zap them with the <b>Buddy Ray</b> to turn them into robot friends who fight for YOU. Grab any car, finish missions, build forts and earn coins.</p>
+  <p>Robots <b>and zombies</b> have invaded Block City! Grab weapons, cars and the 🚁 helicopter. Blast them — or zap them with the <b>Buddy Ray</b> to turn them into robot friends who fight for YOU. Grab any car, finish missions and earn coins.</p>
   <div style="display:flex;gap:10px;margin:14px 0;flex-wrap:wrap;justify-content:center"><button class="btn" id="playBtn" style="font-size:24px;padding:14px 30px">▶ PLAY</button><button class="btn" id="helpBtn" style="font-size:18px">🎮 Controls</button><button class="btn" id="shopBtn2" style="font-size:18px">🛒 Shop</button></div>
 </div>
 
@@ -180,7 +180,7 @@ kbd{background:#fff;color:#222;border-radius:5px;padding:1px 6px;border-bottom:3
     <div class="z" style="left:30%;top:38%;width:24%;border-style:dashed">👆 SWIPE here to look around</div>
     <div class="z c" style="right:44%;bottom:40%;width:10%;aspect-ratio:1;border-color:#ff9a3c">✈<br>Strike</div>
     <div class="z c" style="right:31%;bottom:40%;width:10%;aspect-ratio:1;border-color:#3ff2e0">🤝<br>Buddy</div>
-    <div class="z c" style="right:18%;bottom:40%;width:10%;aspect-ratio:1;border-color:#c56bff">🧱 Build<br><small>⬇ in chopper</small></div>
+    <div class="z c" style="right:18%;bottom:40%;width:10%;aspect-ratio:1;border-color:#c56bff">⬇ Down<br><small>in chopper</small></div>
     <div class="z c" style="right:4%;bottom:40%;width:10%;aspect-ratio:1">🚗🚁<br>In/Out</div>
     <div class="z c" style="right:44%;bottom:5%;width:10%;aspect-ratio:1;border-color:#aaa">🔫<br>Weapon</div>
     <div class="z c" style="right:31%;bottom:5%;width:10%;aspect-ratio:1;border-color:#53d769">⬆ Jump<br><small>Up/Nitro</small></div>
@@ -226,7 +226,7 @@ kbd{background:#fff;color:#222;border-radius:5px;padding:1px 6px;border-bottom:3
       <tr><td>🚁 Helicopter</td><td>Parked at HQ (the yellow H on the map). Stick: forward/turn. Hold ⬆ Jump to go UP, hold ⬇ Down to go down. Planes: speed up on the ground, hold ⬆ Jump to take off, hold ⬇ Down to land (or Shift/Z).</td></tr>
       <tr><td>🏃 Run</td><td>Push the stick all the way out, or tap 🏃 Run (stays on until you tap it again). On a computer hold Shift. The cyan bar under your health is stamina — when it runs out, you have to catch your breath. Sprint Shoes in the Shop let you run faster and longer.</td></tr>
       <tr><td>⬆ Jump</td><td>Jump. In a car with Nitro: speed blast! With Rocket Boots: hold in the air to fly.</td></tr>
-      <tr><td>🧱 Build</td><td>FIRE becomes PLACE. 🎨 changes color, 🔨 breaks a block.</td></tr>
+      
       <tr><td>❤ Damage</td><td>The red edge shows where you got hit from. Blue armor takes hits first. Health comes back after a few seconds without getting hit. Big falls and hard car crashes hurt!</td></tr>
     </table>
   </div>
@@ -235,7 +235,7 @@ kbd{background:#fff;color:#222;border-radius:5px;padding:1px 6px;border-bottom:3
     <table class="keys">
       <tr><td><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd></td><td>Move · drive · fly</td></tr>
       <tr><td>Mouse drag or <kbd>←</kbd><kbd>→</kbd></td><td>Look around</td></tr>
-      <tr><td><kbd>F</kbd> or click</td><td>Fire (or place block in Build mode)</td></tr>
+      <tr><td><kbd>F</kbd> or click</td><td>Fire</td></tr>
       <tr><td><kbd>R</kbd></td><td>Switch weapon</td></tr>
       <tr><td><kbd>T</kbd></td><td>Call airstrike (when ready)</td></tr>
       <tr><td><kbd>Shift</kbd> (on foot)</td><td>Run</td></tr>
@@ -243,7 +243,7 @@ kbd{background:#fff;color:#222;border-radius:5px;padding:1px 6px;border-bottom:3
       <tr><td><kbd>Shift</kbd> or <kbd>Z</kbd></td><td>Chopper DOWN</td></tr>
       <tr><td><kbd>E</kbd></td><td>Get in / out of car or chopper</td></tr>
       <tr><td><kbd>Q</kbd></td><td>Buddy Ray</td></tr>
-      <tr><td><kbd>B</kbd> / <kbd>C</kbd> / <kbd>G</kbd></td><td>Build / color / break</td></tr>
+      
       <tr><td><kbd>M</kbd> / <kbd>H</kbd></td><td>Shop / this help screen</td></tr>
     </table>
   </div>
@@ -1451,7 +1451,7 @@ let bannerT=null;function showBanner(h){const b=$('banner');b.innerHTML=h;b.styl
 // ---------- input ----------
 const keys={};
 window.addEventListener('keydown',e=>{const k=e.key.toLowerCase();if(keys[k])return;keys[k]=true;
-  if(k==='h'){openHelp();return;}if(paused)return;if(k===' '){doJump();jumpHeld=true;}if(k==='f')firing=true;if(k==='e')toggleCar();if(k==='b')toggleBuild();if(k==='c')cycleColor();if(k==='g')doBreak();if(k==='q')useBuddy();if(k==='r')cycleGun();if(k==='t')airstrike();if(k==='x'&&FUN.useNow)FUN.useNow();if(k==='v'&&FUN.usePower)FUN.usePower();if(k==='k'&&FUN.saveNow)FUN.saveNow();if(k==='m')openMenu();});
+  if(k==='h'){openHelp();return;}if(paused)return;if(k===' '){doJump();jumpHeld=true;}if(k==='f')firing=true;if(k==='e')toggleCar();if(k==='q')useBuddy();if(k==='r')cycleGun();if(k==='t')airstrike();if(k==='x'&&FUN.useNow)FUN.useNow();if(k==='v'&&FUN.usePower)FUN.usePower();if(k==='k'&&FUN.saveNow)FUN.saveNow();if(k==='m')openMenu();});
 window.addEventListener('keyup',e=>{const k=e.key.toLowerCase();keys[k]=false;if(k==='f')firing=false;if(k===' ')jumpHeld=false;});
 const joy={x:0,y:0,id:null,cx:0,cy:0};const J=$('joy'),K=$('knob');
 function joyMove(e){let dx=e.clientX-joy.cx,dy=e.clientY-joy.cy;const m=J.clientWidth*.42,l=Math.hypot(dx,dy);if(l>m){dx*=m/l;dy*=m/l;}const cv2=v=>{const a=Math.abs(v);return a<.06?0:Math.sign(v)*Math.pow((a-.06)/.94,1.35);};joy.x=cv2(dx/m);joy.y=cv2(dy/m);K.style.transform='translate('+dx+'px,'+dy+'px)';}
@@ -1469,7 +1469,7 @@ function holdBtn(id,on,off){const b=$(id);b.addEventListener('pointerdown',e=>{e
 let runOn=false;holdBtn('runBtn',()=>{runOn=!runOn;$('runBtn').classList.toggle('on',runOn);snd(runOn?600:400,.06,'square',.04);});
 holdBtn('fire',()=>{firing=true;if(building_)doPlace();},()=>{firing=false;});
 holdBtn('jump',()=>{doJump();jumpHeld=true;},()=>{jumpHeld=false;});
-holdBtn('car',toggleCar);holdBtn('build',()=>{if(inHeli||FUN.flying())heliDown=true;else toggleBuild();},()=>{heliDown=false;});holdBtn('gun',cycleGun);holdBtn('streak',airstrike);updGunBtn();holdBtn('bcolor',cycleColor);holdBtn('bbreak',doBreak);holdBtn('buddy',useBuddy);
+holdBtn('car',toggleCar);holdBtn('build',()=>{if(inHeli||FUN.flying())heliDown=true;},()=>{heliDown=false;});holdBtn('gun',cycleGun);holdBtn('streak',airstrike);updGunBtn();holdBtn('bcolor',cycleColor);holdBtn('bbreak',doBreak);holdBtn('buddy',useBuddy);
 $('menuBtn').addEventListener('click',()=>{audioInit();openMenu();});
 
 // ---------- actions ----------
@@ -1487,7 +1487,7 @@ function toggleCar(){if(P.dead)return;if(FUN.toggle())return;
     if(!placed){P.x=c.x;P.z=c.z;P.y=2.4;}else P.y=groundAt(P.x,P.z,.4,1);c.v=0;c.traffic=false;inCar=null;av.g.visible=true;camYaw=c.h;snd(200,.1,'triangle',.05);return;}
   const c=nearestCar();if(c){if(building_)toggleBuild();inCar=c;c.traffic=false;av.g.visible=false;snd(250,.15,'sawtooth',.05,500);FUN.paintCar(c);const ck=CARK[c.kind];if(ck&&ck.say){speak(ck.say);showBanner(({sports:'🏎 ',bus:'🚌 ',speed:'🚤 ',fish:'🎣 ',warship:'🚢 ',big:'🚚 ',police:'🚓 ',taxi:'🚕 ',fire:'🚒 ',ambulance:'🚑 ',tank:'🪖 ',boat:'🚤 ',mini:'🏎 '}[c.kind]||'🚗 ')+ck.n.toUpperCase()+'!');}}}
 const ghost=new THREE.Mesh(blockGeo,new THREE.MeshBasicMaterial({color:C(BCOL[0]),transparent:true,opacity:.45,depthWrite:false}));ghost.visible=false;scene.add(ghost);
-function toggleBuild(){if(inCar||inHeli)return;building_=!building_;$('build').classList.toggle('on',building_);$('bextra').classList.toggle('hidden',!building_);$('fire').textContent=building_?'🧱 PLACE':'💥 FIRE';ghost.visible=building_;}
+function toggleBuild(){building_=false;$('build').classList.remove('on');$('bextra').classList.add('hidden');$('fire').textContent='💥 FIRE';ghost.visible=false;}// build mode removed (kept getting in the way while fighting)
 function cycleColor(){buildColor=(buildColor+1)%BCOL.length;ghost.material.color.copy(C(BCOL[buildColor]));$('bcolor').style.background=BCOL[buildColor];}
 function frontCell(){return[Math.floor((P.x+Math.sin(P.face)*2.6)/2)*2+1,Math.floor((P.z+Math.cos(P.face)*2.6)/2)*2+1];}
 function updateGhost(){const fc=frontCell(),gx=fc[0],gz=fc[1];
@@ -1896,7 +1896,7 @@ const FUN=(function(){
   F.home=HOME;let homeHint=0;
   F.starterHouse=function(){if(HOME.x===undefined)return;let n=0;const col=[0,6,1];for(let i=-3;i<=3;i++)for(let j=-3;j<=3;j++){if(Math.abs(i)!==3&&Math.abs(j)!==3)continue;const gx=HOME.x+i*2,gz=HOME.z+j*2;if(j===-3&&i===0)continue;
       for(let lv=0;lv<3;lv++){if(lv===1&&(Math.abs(i)===3)&&j===0)continue;if(stackOf(gx,gz).length>lv)continue;if(placeBlock(gx,gz,lv===2?2:(i+j)%2?0:6,true)){S.built.push([gx,gz,lv===2?2:(i+j)%2?0:6]);n++;}}}
-    save();showBanner('🏠 STARTER HOUSE BUILT!<br><small>Use 🧱 Build to make it your own</small>');speak('Your house is ready! Use the build button to add more!');};
+    save();showBanner('🏠 STARTER HOUSE BUILT!');speak('Your house is ready!');};
   function updHome(dt){if(HOME.x===undefined){homeWait+=dt;if(window.BCB_ME||homeWait>6||!window.BCB_NET){if(HOME.x===undefined&&homeWait>=0){homeWait=-1e9;setupHome();}}return;}homeHint-=dt;const inPlot=!inCar&&!P.dead&&Math.abs(P.x-HOME.x)<7&&Math.abs(P.z-HOME.z)<7;
     if(inPlot&&homeHint<=0){homeHint=30;let blocks=0;for(let i=-3;i<=3;i++)for(let j=-3;j<=3;j++)blocks+=stackOf(HOME.x+i*2,HOME.z+j*2).length;
       if(!blocks){F.starterHouse();}else{showBanner('🏠 Welcome home!');speak('Welcome home!');}}}
@@ -3212,7 +3212,7 @@ function update(dt){
     if(tgt){const ddx=tgt.x-tx,ddz=tgt.z-tz;const rx=ddx*(-fz)+ddz*fx,ry=ddx*fx+ddz*fz;$('arrow').style.transform='rotate('+Math.atan2(rx,ry)+'rad)';$('dist').textContent=Math.round(Math.hypot(ddx,ddz))+'m';$('arrowwrap').style.visibility='visible';}
     else $('arrowwrap').style.visibility='hidden';
     if(mission&&['deliver','stars','rescue','coinrush'].indexOf(mission.type)>=0&&tgt){beam.visible=true;beam.position.x=tgt.x;beam.position.z=tgt.z;}else beam.visible=false;
-    {const fl=inHeli||FUN.flying(),bb=$('build');if(bb&&bb.dataset.fl!==String(fl)){bb.dataset.fl=String(fl);bb.innerHTML=fl?'⬇<br>Down':'🧱 Build';bb.style.background=fl?'linear-gradient(#ffb74d,#e65100)':'';if(!fl)heliDown=false;}}
+    {const fl=inHeli||FUN.flying(),bb=$('build');if(bb&&bb.dataset.fl!==String(fl)){bb.dataset.fl=String(fl);bb.innerHTML='⬇<br>Down';bb.style.visibility=fl?'visible':'hidden';bb.style.background='linear-gradient(#ffb74d,#e65100)';if(!fl)heliDown=false;}}
     const st=inCar?'cout':(inHeli||FUN.flying())?'hout':(nearHeli()||FUN.nearPlane())?'heli':(nearestCar()&&!P.dead?'in':'none');if(st!==carBtnState){carBtnState=st;const cb=$('car');cb.style.visibility=st==='none'?'hidden':'visible';cb.textContent={cout:'🚪 Get out',hout:'🚪 Jump out',heli:'🚁 Fly',in:'🚗 Get in'}[st]||'';$('build').style.visibility=inCar?'hidden':'visible';$('build').textContent=inHeli?'⬇ Down':'🧱 Build';$('jump').textContent=inHeli?'⬆ Up':inCar?(S.up.nitro?'🔥 Nitro':'⬆ Jump'):'⬆ Jump';}
     {let bb=null,bd=110;bots.forEach(b=>{if(b.boss&&!b.friend){const d=Math.hypot(b.x-P.x,b.z-P.z);if(d<bd){bd=d;bb=b;}}});const SH=FUN.shipBar();if(SH&&!bb&&!WEV.ufo()){$('bossbar').classList.remove('hidden');$('bossname').textContent='🚢 BATTLESHIP · '+Math.ceil(Math.max(0,SH.hp))+' HP';$('bossfill').style.width=Math.max(0,SH.hp/SH.max*100)+'%';}else{const U=WEV.ufo();if(U&&!bb){$('bossbar').classList.remove('hidden');$('bossname').textContent='🛸 UFO · '+Math.ceil(Math.max(0,U.hp))+' HP';$('bossfill').style.width=Math.max(0,U.hp/U.max*100)+'%';}else $('bossbar').classList.toggle('hidden',!bb);if(bb){$('bossname').textContent='👾 BOSS · LV '+LV()+' · '+Math.ceil(Math.max(0,bb.hp))+' HP'+(bb.rage?' 😡':'')+(bb.shield?' 🛡':'');$('bossfill').style.width=Math.max(0,bb.hp/bb.max*100)+'%';}}}
     {const n=MP.count();$('online').classList.toggle('hidden',!n);$('online').textContent='👥 '+(n+1)+' playing ▸';$('chatBtn').classList.toggle('hidden',!n||!!window.BCB_CHAT_OFF);if(!n)$('chatPanel').classList.add('hidden');}
